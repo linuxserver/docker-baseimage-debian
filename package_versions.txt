@@ -129,7 +129,7 @@ libunbound8             1.17.1-2+deb12u4                deb
 libunistring2           1.0-2                           deb     
 libuuid1                2.38.1-5+deb12u3                deb     
 libxxhash0              0.8.1-1                         deb     
-libzstd1                1.5.4+dfsg2-5                   deb     
+libzstd1                1.5.4+dfsg2-5+deb12u1           deb     
 locales                 2.36-9+deb12u14                 deb     
 login                   1:4.13+dfsg1-1+deb12u2          deb     
 logsave                 1.47.0-2+b2                     deb     
@@ -154,4 +154,4 @@ tzdata                  2026f-0+deb12u1                 deb
 usr-is-merged           37~deb12u1                      deb     
 util-linux              2.38.1-5+deb12u3                deb     
 util-linux-extra        2.38.1-5+deb12u3                deb     
-zlib1g                  1:1.2.13.dfsg-1                 deb     
+zlib1g                  1:1.2.13.dfsg-1+deb12u1         deb     
